@@ -1,6 +1,7 @@
-There are some who call me... Charlie?
-- Currently learning Godot and design patterns for game design!
-- Pronouns: He/Him
+Charlie Love
+- Pronouns: he/him
+- Computer science undergraduate student
+- Hobbyist game designer and programmer
 
 <!--
 **charlie-lv/charlie-lv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
